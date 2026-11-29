@@ -66,7 +66,9 @@ in the Excel summary marks these companies.
 - SCA does not report a separate comparable EBITDA, so Refinitiv EBITDA is 
   used for it.
 - Refinitiv standardises EBITDA, so its figure can differ from the EBITDA 
-  the company reports. For Metsä Board the reported EBITDA was negative.
+  the company reports. For Metsä Board, Refinitiv shows EUR 22.5 million, 
+  while the EBITDA in the company's annual report was EUR −3.9 million and 
+  comparable EBITDA EUR 29.6 million.
 - DSCR is a simplified measure. It does not model refinancing of maturing loans.
 - Some DPO values (SCA, Terveystalo) are high because of how Cost of Revenues 
   is classified in the data, not because of real differences in payment terms.
@@ -85,6 +87,8 @@ nordic-risk-analysis/
 │   └── figures/
 └── data/                             Not included (Refinitiv licence)
 ```
+
+Phase 1, the data pull from LSEG Refinitiv Workspace, was done manually and has no notebook.
 
 ## Data
 
