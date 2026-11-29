@@ -227,3 +227,6 @@ __pycache__/
 
 # macOS
 .DS_Store
+.Rhistory
+.DS_Store
+~$*
